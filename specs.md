@@ -63,3 +63,25 @@ Cada spec: qué cambia y "listo cuando". No se cambia nada fuera de lo que dice 
 **Listo cuando:**
 - Todo precio, teléfono, dirección, año, cifra o testimonio está en CONTEXTO.md o dice [PENDIENTE]
 - Los datos sin respaldo se declaran en la nota de entrega
+
+## Spec 8 — Proceso con el agente
+**Qué cambia:** archivos del repositorio y forma de trabajar (no cambia index.html).
+**Listo cuando:**
+- Existe un archivo de contexto con negocio, cliente, tono, diseño, datos reales y reglas
+- specs.md tiene un spec por cada criterio de la hoja del parcial, cada uno con "listo cuando"
+- Hay al menos un pedido de verificación al agente sin cambiar nada y una corrección posterior
+- Hay al menos cuatro commits con nota, uno que dice "versión aprobada"
+- La nota de entrega dice qué se le pidió al agente, qué falló o inventó y qué se ajustó a mano
+
+## Spec 9 — Argumento de negocio
+**Qué cambia:** parte 5 de entrega.md.
+**Listo cuando:**
+- Son tres frases que deciden entre HTML, CSS y JS puros o WordPress
+- Se apoyan en al menos dos preguntas vistas: quién cambia los textos, cada cuánto cambian, si vende, agenda o publica seguido
+- Hablan del negocio GreenPro, no de las opciones en general
+
+## Spec 10 — Bitácora de equipo
+**Qué cambia:** parte 6 de entrega.md.
+**Listo cuando:**
+- Dice quién hizo qué y cuándo
+- Incluye a todos los integrantes (en trabajo individual, qué hizo y cuándo)
