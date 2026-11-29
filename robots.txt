@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://TU-SITIO.vercel.app/sitemap.xml
+Sitemap: https://mi-sitio-nuevo.vercel.app/sitemap.xml
