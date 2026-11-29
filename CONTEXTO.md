@@ -31,6 +31,7 @@
 - Dirección física: [PENDIENTE]
 - Años de experiencia, número de clientes, testimonios: [PENDIENTE] (no se publican)
 - Horario de atención: [PENDIENTE]
+- Confirmado por el dueño el 2026-11-29: ofrecemos cotización por escrito y sin sorpresas al final; la cuadrilla va uniformada; atendemos San Miguel de Allende y sus alrededores; volamos el terreno con dron para analizarlo antes de empezar.
 
 ## 6. Reglas
 - No inventar precios, años, cifras, testimonios ni direcciones.
