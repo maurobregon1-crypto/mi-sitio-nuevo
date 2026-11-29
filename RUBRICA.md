@@ -8,8 +8,8 @@ Estado: ✅ cumple · 🟡 falta confirmar · ⛔ lo haces tú (no lo puede hace
 | 2 | Llamado a la acción (8%) | Botón visible sin scroll (laptop y celular); texto dice qué pasa; funciona; se repite al final | ✅ "Pedir cotización por WhatsApp" arriba y en Contacto. 🟡 Verificar en celular real |
 | 3 | Diseño visual (15%) | Jerarquía; espacio; contraste; máx. 2 tipografías; colores en :root; imágenes consistentes | ✅ Fraunces + Inter, variables en :root. 🟡 Contraste: falta medirlo en PageSpeed (Accesibilidad) |
 | 4 | Responsivo (10%) | Sin scroll horizontal; menú móvil; texto legible; se adapta; botones grandes; 768 px | ✅ Verificado a 375 px y 768 px: sin scroll horizontal, botones de 44 px o más, letra mínima 13 px |
-| 5 | SEO técnico (15%) | title ~60; description ~150; lang="es"; alt en todas; Open Graph; sitemap y robots | ✅ title 54 car., lang es, alt, OG. ⛔ Cambiar `TU-SITIO.vercel.app` por tu dirección real en index.html, sitemap.xml y robots.txt |
-| 6 | Rendimiento y accesibilidad (8%) | 90+ ambos en celular; imágenes ligeras; sin scripts sin usar | ⛔ Medir en pagespeed.web.dev. Riesgo: video del hero (puede bajar el rendimiento) |
+| 5 | SEO técnico (15%) | title ~60; description ~150; lang="es"; alt en todas; Open Graph; sitemap y robots | ✅ title 54 car., lang es, alt, OG. ✅ Dirección real https://mi-sitio-nuevo.vercel.app en index.html, sitemap.xml y robots.txt; abren sin iniciar sesión |
+| 6 | Rendimiento y accesibilidad (8%) | 90+ ambos en celular; imágenes ligeras; sin scripts sin usar | ✅ Medido en pagespeed.web.dev (celular, 2026-11-29): Rendimiento 99, Accesibilidad 100 |
 | 7 | Sin datos inventados (12%) | Todo dato real o [PENDIENTE] | ✅ Sin precios, años, cifras ni testimonios. Datos en CONTEXTO.md |
 | 8 | Proceso con el agente (10%) | Contexto; specs.md; verificación sin cambiar; 4+ commits (uno "versión aprobada"); nota | ⛔ Los commits y la nota deben ser tuyos. Guía en PASOS.md |
 | 9 | Argumento de negocio (5%) | 3 frases, decide y usa 2+ preguntas | ⛔ Borrador en entrega.md |
