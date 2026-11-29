@@ -4,10 +4,10 @@ Estado: ✅ cumple · 🟡 falta confirmar · ⛔ lo haces tú (no lo puede hace
 
 | # | Criterio (peso) | Puntos | Estado |
 |---|---|---|---|
-| 1 | Estructura (12%) | Un h1; h2 en orden; h3 sin saltos; header/nav/main/section/footer; menú a cada sección; contenido real | ✅ h1 único, h2 por sección, menú con anclas. 🟡 Revisar con el agente que no haya saltos h2→h4 |
+| 1 | Estructura (12%) | Un h1; h2 en orden; h3 sin saltos; header/nav/main/section/footer; menú a cada sección; contenido real | ✅ h1 único con ciudad, h2 en orden (por qué elegirnos antes de servicios), sin saltos de nivel, menú con anclas verificado |
 | 2 | Llamado a la acción (8%) | Botón visible sin scroll (laptop y celular); texto dice qué pasa; funciona; se repite al final | ✅ "Pedir cotización por WhatsApp" arriba y en Contacto. 🟡 Verificar en celular real |
-| 3 | Diseño visual (15%) | Jerarquía; espacio; contraste; máx. 2 tipografías; colores en :root; imágenes consistentes | ✅ Fraunces + Inter, variables en :root. 🟡 Medir contraste con PageSpeed |
-| 4 | Responsivo (10%) | Sin scroll horizontal; menú móvil; texto legible; se adapta; botones grandes; 768 px | ✅ Probado antes en móvil. 🟡 Probar 768 px |
+| 3 | Diseño visual (15%) | Jerarquía; espacio; contraste; máx. 2 tipografías; colores en :root; imágenes consistentes | ✅ Fraunces + Inter, variables en :root. 🟡 Contraste: falta medirlo en PageSpeed (Accesibilidad) |
+| 4 | Responsivo (10%) | Sin scroll horizontal; menú móvil; texto legible; se adapta; botones grandes; 768 px | ✅ Verificado a 375 px y 768 px: sin scroll horizontal, botones de 44 px o más, letra mínima 13 px |
 | 5 | SEO técnico (15%) | title ~60; description ~150; lang="es"; alt en todas; Open Graph; sitemap y robots | ✅ title 54 car., lang es, alt, OG. ⛔ Cambiar `TU-SITIO.vercel.app` por tu dirección real en index.html, sitemap.xml y robots.txt |
 | 6 | Rendimiento y accesibilidad (8%) | 90+ ambos en celular; imágenes ligeras; sin scripts sin usar | ⛔ Medir en pagespeed.web.dev. Riesgo: video del hero (puede bajar el rendimiento) |
 | 7 | Sin datos inventados (12%) | Todo dato real o [PENDIENTE] | ✅ Sin precios, años, cifras ni testimonios. Datos en CONTEXTO.md |
